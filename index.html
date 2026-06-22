@@ -1,0 +1,621 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PlacementInsights</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="bootstrap/dist/css/bootstrap.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Syne+Mono&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Zalando+Sans+Expanded:ital,wght@0,200..900;1,200..900&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+    <!-- Navigation -->
+    <nav>
+        <div class="container">
+            <div class="logo">PlacementInsights</div>
+            <ul id="nav-menu">
+                <li><a href="#" onclick="showPage('home')">Home</a></li>
+                <li><a href="#" onclick="navigateProtected('experiences')">Experiences</a></li>
+                <li><a href="#" onclick="navigateProtected('share')">Share Experience</a></li>
+                <li><a href="#" onclick="navigateProtected('explore')">Explore</a></li>
+                <li><a href="#" onclick="navigateProtected('dashboard')">Dashboard</a></li>
+
+            </ul>
+            <div class="nav-actions">
+            
+
+                <div id="auth-nav-item">
+                    <a href="#" onclick="showPage('login')">Login</a>
+                </div>
+
+                    <button id="theme-toggle" class="theme-toggle" type="button">
+                    Dark Mode
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Home Page -->
+    <div id="home-page">
+        <!-- Hero Section -->
+        <section class="hero">
+            <div class="container">
+                <h1>Know Your Seniors' Placement Experiences</h1>
+                <p>Prepare smartly by learning from your college's real placement stories</p>
+                <div class="btn-group">
+                    <a href="#" class="btn btn-primary" onclick="showPage('experiences')"> Explore Experiences </a>
+                    <a href="#" class="btn btn-secondary" onclick="showPage('share')"> Share Your Story</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Why Portal Section -->
+        <section class="why-portal">
+            <div class="container">
+                <h2 class="section-title">Why This Portal ?</h2>
+                <div class="features-grid">
+                    <div class="feature-card">
+                        <h3>Help Juniors Prepare</h3>
+                        <p>Your experience can help upcoming batches prepare better for placement drives and understand
+                            what companies are looking for.</p>
+                    </div>
+                    <div class="feature-card">
+                        <h3>Real Questions, Real Patterns</h3>
+                        <p>Get access to actual interview questions asked to your seniors. Know the pattern, know what
+                            to expect.</p>
+                    </div>
+                    <div class="feature-card">
+                        <h3>Company Rounds & Flow</h3>
+                        <p>Understand the complete interview process - from aptitude tests to HR rounds - for each
+                            company that visits campus.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Stats Section -->
+        <!-- <section class="stats">
+                <div class="container">
+                    <h2 class="section-title"></h2>
+                    <div class="stats-grid">
+                        <div class="stat-box">
+                            <h2 id="company-count">6</h2>
+                            <p>Total Companies</p>
+                        </div>
+                        <div class="stat-box">
+                            <h2 id="exp-count">10+</h2>
+                            <p>Shared Experiences</p>
+                        </div>
+                        <div class="stat-box">
+                            <h2 id="contributor-count">40</h2>
+                            <p>Active Contributors</p>
+                        </div>
+                    </div>
+                </div>
+            </section> -->
+
+        <section class="info-section info-section-alt">
+            <div class="container reveal-on-scroll">
+                <h2 class="section-title">About PlacementInsights</h2>
+                <p class="info-intro">PlacementInsights is a complete campus placement preparation ecosystem. It
+                    combines authentic senior experiences, structured preparation resources, and personalized student
+                    tools so every learner can move from confusion to confidence with a clear plan.</p>
+                <div class="features-grid">
+                    <div class="feature-card info-card">
+                        <h3>Experience Library</h3>
+                        <p>Explore role-wise interview journeys with rounds, technical depth, HR expectations, and
+                            practical tips that reflect real campus hiring patterns.</p>
+                    </div>
+                    <div class="feature-card info-card">
+                        <h3>Preparation Intelligence</h3>
+                        <p>Use branch, role, CTC, location, and tag filters to quickly discover what matters most for
+                            your target company and profile.</p>
+                    </div>
+                    <div class="feature-card info-card">
+                        <h3>Growth-Driven Community</h3>
+                        <p>Connect with contributors, ask follow-up questions, and continuously improve preparation
+                            through shared, practical guidance.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="info-section">
+            <div class="container reveal-on-scroll">
+                <h3 class="info-heading">1. Verified Experiences</h3>
+                <p class="info-intro">Every experience is structured to make preparation actionable. Students can
+                    understand complete interview flow and avoid random preparation.</p>
+                <div class="features-grid">
+                    <div class="feature-card info-card">
+                        <h3>Round-by-Round Breakdown</h3>
+                        <p>Aptitude, coding, technical, managerial, and HR rounds are documented with expectations and
+                            complexity level.</p>
+                    </div>
+                    <div class="feature-card info-card">
+                        <h3>Question Pattern Clarity</h3>
+                        <p>Frequently asked topics are captured to help juniors practice the right concepts before
+                            interviews.</p>
+                    </div>
+                    <div class="feature-card info-card">
+                        <h3>Practical Preparation Tips</h3>
+                        <p>Contributor advice includes revision strategy, mistakes to avoid, and final-week preparation
+                            checklists.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="info-section info-section-alt">
+            <div class="container reveal-on-scroll">
+                <h3 class="info-heading">2. Smart Search & Discovery Workflow</h3>
+                <p class="info-intro">You can discover relevant opportunities faster through an intelligent workflow
+                    designed for focused preparation.</p>
+                <div class="workflow-grid">
+                    <div class="workflow-step">
+                        <span>Step 1</span>
+                        <h4>Choose Your Target</h4>
+                        <p>Select branch, role type, year, and difficulty to narrow results based on your goal.</p>
+                    </div>
+                    <div class="workflow-step">
+                        <span>Step 2</span>
+                        <h4>Refine with CTC & Location</h4>
+                        <p>Apply CTC range and location filters to prioritize the most relevant opportunities.</p>
+                    </div>
+                    <div class="workflow-step">
+                        <span>Step 3</span>
+                        <h4>Use Tags for Deep Focus</h4>
+                        <p>Search by tags like #DSA, #SystemDesign, #BehavioralRounds for topic-level preparation.</p>
+                    </div>
+                    <div class="workflow-step">
+                        <span>Step 4</span>
+                        <h4>Save and Revisit</h4>
+                        <p>Bookmark high-value experiences and build your shortlist for daily revision.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="info-section">
+            <div class="container reveal-on-scroll">
+                <h3 class="info-heading">3. Community Collaboration</h3>
+                <p class="info-intro">The platform is not only for reading posts. It is a collaborative learning
+                    environment where juniors and seniors improve together.</p>
+                <div class="features-grid">
+                    <div class="feature-card info-card">
+                        <h3>Comment-Based Q&A</h3>
+                        <p>Ask specific follow-up questions under an experience and clarify interview expectations
+                            directly.</p>
+                    </div>
+                    <div class="feature-card info-card">
+                        <h3>Share to Peer Groups</h3>
+                        <p>Send useful experiences to WhatsApp, Telegram, and LinkedIn groups for collaborative
+                            preparation.</p>
+                    </div>
+                    <div class="feature-card info-card">
+                        <h3>Contributor Visibility</h3>
+                        <p>Follow active seniors and discover future posts from contributors with strong interview
+                            insight.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="info-section info-section-alt">
+            <div class="container reveal-on-scroll">
+                <h3 class="info-heading">4. Personalized Dashboard Workflow</h3>
+                <p class="info-intro">Your dashboard turns random preparation into a consistent system through tracking
+                    and planning.</p>
+                <div class="workflow-grid">
+                    <div class="workflow-step">
+                        <span>Step 1</span>
+                        <h4>Track Contributions</h4>
+                        <p>Monitor your shared experiences and maintain a strong contribution profile.</p>
+                    </div>
+                    <div class="workflow-step">
+                        <span>Step 2</span>
+                        <h4>Manage Saved Items</h4>
+                        <p>Build a personalized list of bookmarked experiences and high-priority resources.</p>
+                    </div>
+                    <div class="workflow-step">
+                        <span>Step 3</span>
+                        <h4>Write Preparation Journal</h4>
+                        <p>Keep company-wise notes and revise your learnings before assessments and interviews.</p>
+                    </div>
+                    <div class="workflow-step">
+                        <span>Step 4</span>
+                        <h4>Set Goals & Milestones</h4>
+                        <p>Define measurable goals and complete milestones to maintain preparation momentum.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="info-section">
+            <div class="container reveal-on-scroll">
+                <h3 class="info-heading">5. Resource Hub & AI Assistance</h3>
+                <p class="info-intro">Beyond experiences, you get a practical preparation stack with downloadable
+                    resources and assistant support.</p>
+                <div class="features-grid">
+                    <div class="feature-card info-card">
+                        <h3>Curated Study Material</h3>
+                        <p>Access aptitude, coding, SQL, resume, and company-specific resources in one organized area.
+                        </p>
+                    </div>
+                    <div class="feature-card info-card">
+                        <h3>AI Placement Assistant</h3>
+                        <p>Get quick answers for resume, DSA, HR, and preparation strategy questions during practice.
+                        </p>
+                    </div>
+                    <div class="feature-card info-card">
+                        <h3>Voice Query Support</h3>
+                        <p>Use voice input for faster interaction when you want instant assistance while studying.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="info-section info-section-alt">
+            <div class="container reveal-on-scroll">
+                <h3 class="info-heading">6. Secure Access Workflow</h3>
+                <p class="info-intro">The platform follows a login-first model so only authorized users can access
+                    protected features.</p>
+                <div class="workflow-grid">
+                    <div class="workflow-step">
+                        <span>Step 1</span>
+                        <h4>Authenticate</h4>
+                        <p>Login with college credentials and strong password validation checks.</p>
+                    </div>
+                    <div class="workflow-step">
+                        <span>Step 2</span>
+                        <h4>Authorize</h4>
+                        <p>Protected pages such as Experiences, Share, Explore, and Dashboard require active login.</p>
+                    </div>
+                    <div class="workflow-step">
+                        <span>Step 3</span>
+                        <h4>Personalize Access</h4>
+                        <p>User preferences are used to show more relevant suggestions and focused content.</p>
+                    </div>
+                    <div class="workflow-step">
+                        <span>Step 4</span>
+                        <h4>Continue Securely</h4>
+                        <p>Students can safely contribute, save, and interact inside an authenticated environment.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <!-- Experiences Page -->
+    <div id="experiences-page" class="hidden">
+        <section class="experiences">
+            <div class="container">
+                <h2 class="section-title">Placement Experiences</h2>
+
+                <div class="search-filter">
+                    <input type="text" id="search-company" placeholder="Search by company name..."
+                        onkeyup="filterExperiences()">
+                    <select id="filter-branch" onchange="filterExperiences()">
+                        <option value="">All Branches</option>
+                        <option value="CSE">CSE</option>
+                        <option value="IT">IT</option>
+                        <option value="ECE">ECE</option>
+                        <option value="EEE">EEE</option>
+                        <option value="CSE-DS">CSE-DS</option>
+                        <option value="Mechanical">Mechanical</option>
+                    </select>
+                    <select id="filter-year" onchange="filterExperiences()">
+                        <option value="">All Years</option>
+                        <option value="2025">2025</option>
+                        <option value="2024">2024</option>
+                        <option value="2023">2023</option>
+                    </select>
+                    <select id="filter-difficulty" onchange="filterExperiences()">
+                        <option value="">All Difficulties</option>
+                        <option value="Easy">Easy</option>
+                        <option value="Medium">Medium</option>
+                        <option value="Hard">Hard</option>
+                    </select>
+                    <select id="filter-role" onchange="filterExperiences()">
+                        <option value="">All Roles</option>
+                        <option value="SDE">SDE</option>
+                        <option value="Analyst">Analyst</option>
+                        <option value="Consultant">Consultant</option>
+                        <option value="Support">Support</option>
+                    </select>
+                    <select id="filter-location" onchange="filterExperiences()">
+                        <option value="">All Locations</option>
+                        <option value="Bengaluru">Bengaluru</option>
+                        <option value="Pune">Pune</option>
+                        <option value="Hyderabad">Hyderabad</option>
+                        <option value="Remote">Remote</option>
+                    </select>
+                    <input type="number" id="filter-min-ctc" placeholder="Min CTC (LPA)" onkeyup="filterExperiences()">
+                    <input type="number" id="filter-max-ctc" placeholder="Max CTC (LPA)" onkeyup="filterExperiences()">
+                    <input type="text" id="filter-tag" placeholder="Filter by tag (e.g. DSA)"
+                        onkeyup="filterExperiences()">
+                </div>
+
+                <div id="smart-recommendations" class="smart-recommendations"></div>
+                <div class="experience-grid" id="experience-grid"></div>
+            </div>
+        </section>
+    </div>
+
+    <!-- Share Experience Page -->
+    <div id="share-page" class="hidden">
+        <section style="padding: 4rem 5%; background: linear-gradient(to top, #020a1d , #2f384e , #020a1d );">
+            <div class="container">
+                <h2 class="section-title" style="color: white;">Share Your Placement Experience</h2>
+                <form class="share-form" onsubmit="submitExperience(event)">
+                    <div class="form-group">
+                        <label>Full Name *</label>
+                        <input type="text" id="name" required>
+                    </div>
+                    <div class="form-group">
+                        <label>Email / College Roll No. *</label>
+                        <input type="text" id="email" required>
+                    </div>
+                    <div class="form-group">
+                        <label>Branch *</label>
+                        <select id="branch" required>
+                            <option value="">Select Branch</option>
+                            <option value="CSE">Computer Science (CSE)</option>
+                            <option value="IT">Information Technology (IT)</option>
+                            <option value="ECE">Electronics & Communication (ECE)</option>
+                            <option value="EEE">Electrical Engineering (EEE)</option>
+                            <option value="Mechanical">Mechanical Engineering</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label>Year of Placement *</label>
+                        <select id="year" required>
+                            <option value="">Select Year</option>
+                            <option value="2025">2025</option>
+                            <option value="2024">2024</option>
+                            <option value="2023">2023</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label>Company Name *</label>
+                        <input type="text" id="company" required>
+                    </div>
+                    <div class="form-group">
+                        <label>Role Type *</label>
+                        <select id="role" required>
+                            <option value="">Select Role</option>
+                            <option value="SDE">SDE</option>
+                            <option value="Analyst">Analyst</option>
+                            <option value="Consultant">Consultant</option>
+                            <option value="Support">Support</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label>Job Location *</label>
+                        <input type="text" id="location" placeholder="e.g. Bengaluru" required>
+                    </div>
+                    <div class="form-group">
+                        <label>CTC (LPA) *</label>
+                        <input type="number" id="ctc" min="1" step="0.1" required>
+                    </div>
+                    <div class="form-group">
+                        <label>Tags (comma separated)</label>
+                        <input type="text" id="tags" placeholder="DSA, SystemDesign, BehavioralRounds">
+                    </div>
+                    <div class="form-group">
+                        <label>Number of Rounds *</label>
+                        <input type="number" id="num-rounds" min="1" max="10" required>
+                    </div>
+                    <div class="form-group">
+                        <label>Profile Picture</label>
+                        <input type="file" id="profile-photo" accept="image/*">
+                    </div>
+                    <div class="form-group">
+                        <label>Round Details *</label>
+                        <textarea id="round-details"
+                            placeholder="E.g., Round 1: Aptitude test (Quant, Verbal, Logical)&#10;Round 2: Technical Interview (DSA, OOPs)&#10;Round 3: HR Interview"
+                            required></textarea>
+                    </div>
+                    <div class="form-group">
+                        <label>Technical Questions</label>
+                        <textarea id="tech-questions"
+                            placeholder="Share important technical questions asked..."></textarea>
+                    </div>
+                    <div class="form-group">
+                        <label>HR Questions</label>
+                        <textarea id="hr-questions" placeholder="Share HR questions asked..."></textarea>
+                    </div>
+                    <div class="form-group">
+                        <label>Tips for Juniors</label>
+                        <textarea id="tips" placeholder="Share your preparation tips and advice..."></textarea>
+                    </div>
+                    <div class="form-group">
+                        <label>Difficulty Level *</label>
+                        <select id="difficulty" required>
+                            <option value="">Select Difficulty</option>
+                            <option value="Easy">Easy</option>
+                            <option value="Medium">Medium</option>
+                            <option value="Hard">Hard</option>
+                        </select>
+                    </div>
+                    <button type="submit" class="submit-btn">Submit Experience</button>
+                </form>
+            </div>
+        </section>
+    </div>
+
+    <!-- Explore Page -->
+    <div id="explore-page" class="hidden">
+        <section style="padding: 4rem 5%; background: #f8f9fa;">
+            <div class="container">
+                <h2 class="section-title">Explore Resources</h2>
+                <p style="text-align: center; color: #0c0c0c; margin-bottom: 3rem; font-size: 1.1rem;">
+                    Study materials, preparation guides, and company-specific resources shared by seniors
+                </p>
+
+                <div class="search-filter">
+                    <input type="text" id="search-pdf" placeholder="Search resources..." onkeyup="filterPDFs()">
+                    <select id="filter-category" onchange="filterPDFs()">
+                        <option value="">All Categories</option>
+                        <option value="Aptitude">Aptitude</option>
+                        <option value="Technical">Technical</option>
+                        <option value="Company Specific">Company Specific</option>
+                        <option value="Resume">Resume & HR</option>
+                        <option value="Coding">Coding Practice</option>
+                    </select>
+                </div>
+
+                <div class="experience-grid" id="pdf-grid"></div>
+            </div>
+        </section>
+    </div>
+
+    <!-- Detail Page -->
+    <div id="detail-page" class="hidden">
+        <section style="padding: 4rem 5%; background: linear-gradient(to top, #020a1d , #2f384e , #020a1d );">
+            <div class="container">
+                <a href="#" class="back-btn" onclick="showPage('experiences')">Back to Experiences</a>
+                <div class="detail-page" id="detail-content"></div>
+                <div class="detail-actions">
+                    <button type="button" class="submit-btn action-btn" onclick="toggleBookmark()">Bookmark</button>
+                    <button type="button" class="submit-btn action-btn" onclick="shareExperience('whatsapp')">Share
+                        WhatsApp</button>
+                    <button type="button" class="submit-btn action-btn" onclick="shareExperience('telegram')">Share
+                        Telegram</button>
+                    <button type="button" class="submit-btn action-btn" onclick="shareExperience('linkedin')">Share
+                        LinkedIn</button>
+                </div>
+                <div class="comment-box">
+                    <h3>Comment Section</h3>
+                    <p>Ask follow-up questions to seniors.</p>
+                    <form id="comment-form">
+                        <textarea id="comment-input" placeholder="Write your question/comment..." required></textarea>
+                        <button type="submit" class="submit-btn">Post Comment</button>
+                    </form>
+                    <div id="comment-list"></div>
+                </div>
+                <a href="#" class="back-btn" onclick="showPage('experiences')">Back to Experiences</a>
+            </div>
+        </section>
+    </div>
+
+    <!-- Login Page -->
+    <div id="login-page" class="hidden">
+        <div class="login-container">
+            <h2>Welcome Back</h2>
+            <div class="tab-btns">
+                <button class="tab-btn active" onclick="switchTab('login')">Login</button>
+                <button class="tab-btn" onclick="switchTab('signup')">Sign Up</button>
+            </div>
+
+            <form id="login-form">
+                <div class="form-group">
+                    <label style="color: white;">College Email</label>
+                    <input type="email" placeholder="Enter College mail" required>
+                </div>
+                <div class="form-group">
+                    <label style="color: white;">Password</label>
+                    <input type="password" placeholder="Case Sensitive" required>
+                </div>
+                <div class="form-group">
+                    <label style="color: white;">Preferred Branch (for smart recommendations)</label>
+                    <select id="preferred-branch" required>
+                        <option value="CSE">CSE</option>
+                        <option value="IT">IT</option>
+                        <option value="ECE">ECE</option>
+                        <option value="EEE">EEE</option>
+                        <option value="Mechanical">Mechanical</option>
+                        <option value="CSE-DS">CSE-DS</option>
+                    </select>
+                </div>
+                <p class="auth-note">Minimum 8 chars, upper/lowercase, number and symbol are required.</p>
+                <button type="submit" class="submit-btn">Login</button>
+            </form>
+            <!-- signup-form -->
+            <form id="signup-form" class="hidden">
+                <div class="form-group">
+                    <label style="color: white;">Full Name</label>
+                    <input type="text" placeholder="Enter Full Name" required>
+                </div>
+                <div class="form-group">
+                    <label style="color: white;">College Email</label>
+                    <input type="email" placeholder="Enter email" required>
+                </div>
+                <div class="form-group">
+                    <label style="color: white;">Branch</label>
+                    <select required>
+                        <option value="" style="color: white; background-color: black;">Select Branch</option>
+                        <option value="CSE" style="color: white; background-color: black;">CSE</option>
+                        <option value="IT" style="color: white; background-color: black;">IT</option>
+                        <option value="ECE" style="color: white; background-color: black;">ECE</option>
+                        <option value="EEE" style="color: white; background-color: black;">EEE</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label style="color: white;">Password</label>
+                    <input type="password" placeholder="Case Sensitive" required>
+                </div>
+                <button type="submit" class="submit-btn">Sign Up</button>
+            </form>
+        </div>
+    </div>
+
+    <!-- Dashboard -->
+    <div id="dashboard-page" class="hidden">
+        <section class="dashboard-section">
+            <div class="container">
+                <h2 class="section-title">Student Dashboard</h2>
+                <div id="dashboard-stats" class="dashboard-grid"></div>
+                <div class="dashboard-card">
+                    <h3>Personalized Feed</h3>
+                    <div id="personalized-feed"></div>
+                </div>
+                <div class="dashboard-card">
+                    <h3>Preparation Journal</h3>
+                    <textarea id="journal-input" placeholder="Write your preparation notes by company..."></textarea>
+                    <button type="button" class="submit-btn" onclick="saveJournal()">Save Notes</button>
+                </div>
+                <div class="dashboard-card">
+                    <h3>Goals & Milestones</h3>
+                    <input type="text" id="goal-input" placeholder="Set a preparation goal">
+                    <button type="button" class="submit-btn" onclick="addGoal()">Add Goal</button>
+                    <ul id="goal-list"></ul>
+                </div>
+                <div class="dashboard-card">
+                    <h3>Leaderboard (Top contributors this month)</h3>
+                    <div id="leaderboard"></div>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <p>PlacementInsights. For Internal Institute Use Only.</p>
+
+            <p>Designed & Developed by <span style="color: yellow; "><i>mahajanhemant</i></span></p>
+        </div>
+    </footer>
+
+
+    <script src="script.js"></script>
+    <div class="chatbot-widget">
+        <h4>Placement AI Assistant</h4>
+        <div id="chatbot-log" class="chatbot-log"></div>
+        <input id="chatbot-input" type="text" placeholder="Ask about placements...">
+        <div class="chatbot-actions">
+            <button type="button" onclick="askChatbot()">Send</button>
+            <button type="button" onclick="startVoiceAssistant()">Voice</button>
+        </div>
+    </div>
+</body>
+
+</html>
